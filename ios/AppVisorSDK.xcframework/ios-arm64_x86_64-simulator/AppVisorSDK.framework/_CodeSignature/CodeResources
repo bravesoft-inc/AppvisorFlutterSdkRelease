@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/AppVisorSDK-Swift.h</key>
 		<data>
-		u8nWmiWu1W1LFIaeScVCsKiUZFQ=
+		+qmQ9fwGgW0KXerq/kgJJLGm1Vo=
 		</data>
 		<key>Headers/AppVisorSDK.h</key>
 		<data>
@@ -14,51 +14,51 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		2DmMXpkW8BttOTQuKUHkm1Cpc64=
+		Ory9cFWOsiTR53R/RGZ2eOz9eTI=
 		</data>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		Tty4zFWQpMWJNqljpknDXBn30ww=
+		/p+GSwvI2P7tpNj9v4IcmE7DR40=
 		</data>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		vf/JpyRwD1CiIQfuHBaXy0Nu9EI=
+		30kV2lnNNoDXw3lcbmEvHcvYYAI=
 		</data>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		6qYQuICtMDTv4gxF6GMKHPn4Ffc=
+		tPIlkDmXemzGRMoi5yPPIT/o4OA=
 		</data>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		vf/JpyRwD1CiIQfuHBaXy0Nu9EI=
+		30kV2lnNNoDXw3lcbmEvHcvYYAI=
 		</data>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		miI6UvSpYMvKAUPtNiW0AvF6kH4=
+		foCiHftX1489x95asHi5HMRAzgI=
 		</data>
 		<key>Modules/AppVisorSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		Tty4zFWQpMWJNqljpknDXBn30ww=
+		/p+GSwvI2P7tpNj9v4IcmE7DR40=
 		</data>
 		<key>Modules/AppVisorSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		Hjfk/QnnQayRHTZ0C+byDkNMjRU=
+		r5xYfDn3FSe1lCneEs62wmPLRBI=
 		</data>
 		<key>Modules/AppVisorSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		04n16XR54mc5B7LJV8Q8RCnRG0U=
+		iYffvZgV9cb/A59c6CX7Wn+oJtc=
 		</data>
 		<key>Modules/AppVisorSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Hjfk/QnnQayRHTZ0C+byDkNMjRU=
+		r5xYfDn3FSe1lCneEs62wmPLRBI=
 		</data>
 		<key>Modules/AppVisorSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		BGWUJE7qhdFF/jfKZD5daJ+AzpQ=
+		jCceL+UtCYvvCTH7NpNp6WhAaQk=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		6mp7ABEGKr9L8JNcDXQyywuhEmc=
+		S6htQtRi4TJ5dp+ZuHgGP3vldo8=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
@@ -71,7 +71,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			keLnaIV9xhQHZyYyPaM5Nk/1rqX3LqqwaJG3lXcgb6A=
+			ArzP36TlOxLH48KUiiDfGptpNoGIIsRl+duJ1UQBHpA=
 			</data>
 		</dict>
 		<key>Headers/AppVisorSDK.h</key>
@@ -85,77 +85,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pxfa79c5OP+bytJ4xzGalQeA+AviV/vuk0xdy0w3myI=
+			rkUwtdGPKBPjcN5Qiawc64AyD7kjDmLZonfP5SDXp/k=
 			</data>
 		</dict>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			j5cjXxZz1YrmL0lX0yX+d/kORvJ8AhkmUWXknop3DRw=
+			58iKy5T632042ZO8FXaWQfiDSRLlXDEK79S6wW7hINA=
 			</data>
 		</dict>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UK/DFV9lykbFZgmrSSuAvaXgMyWzh4U+Hp0mOA8gU88=
+			ERR9QhaKt9rUA5nvYSLT5FFCXJ5U7ItJySQRHxFgqes=
 			</data>
 		</dict>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			j5cjXxZz1YrmL0lX0yX+d/kORvJ8AhkmUWXknop3DRw=
+			58iKy5T632042ZO8FXaWQfiDSRLlXDEK79S6wW7hINA=
 			</data>
 		</dict>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jgFSm6LRNgeNwDE6H9JCWZJGYLgQ/DZwV8Jv7a0fxkw=
+			mgc+GNEYFmLcNcqmcygneGMId3+xUV9su7/SqA50BK8=
 			</data>
 		</dict>
 		<key>Modules/AppVisorSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pxfa79c5OP+bytJ4xzGalQeA+AviV/vuk0xdy0w3myI=
+			rkUwtdGPKBPjcN5Qiawc64AyD7kjDmLZonfP5SDXp/k=
 			</data>
 		</dict>
 		<key>Modules/AppVisorSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FPvf1owS6GHf998OuQ6h/MVsWKWZaJxyHVJ4MQFoVe8=
+			eesKnwv5LvJDKCjp3ryj2Jl/R+WUhxGpQdCtDXevNSU=
 			</data>
 		</dict>
 		<key>Modules/AppVisorSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			H4M4GNIQ/40etYBfzXqHVtnigk3GC5UVvZ3HiCuJraQ=
+			i4P4Xchk7xeS0q6iesImbReZ1tiq1PGPMc97ZIAeI4o=
 			</data>
 		</dict>
 		<key>Modules/AppVisorSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FPvf1owS6GHf998OuQ6h/MVsWKWZaJxyHVJ4MQFoVe8=
+			eesKnwv5LvJDKCjp3ryj2Jl/R+WUhxGpQdCtDXevNSU=
 			</data>
 		</dict>
 		<key>Modules/AppVisorSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/yfSCkpAdnaNw9GS7Vds4xeNO9UjISyE8qHRMcJPdR4=
+			FQghogBdwOQ6faM/yKQ8+VMrhzj9wytbiGSoRwPMD/Y=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kmg686LuJHWkTO8lXsz1l8jOev+gvDK3SSC9ofeIdMA=
+			9xrOOXVXuhukzoXuIh/U8+nVj4hypORsOn+Ibie8BzA=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>

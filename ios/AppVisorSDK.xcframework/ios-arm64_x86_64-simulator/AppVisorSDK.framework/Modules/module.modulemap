@@ -7,5 +7,4 @@ framework module AppVisorSDK {
 
 module AppVisorSDK.Swift {
   header "AppVisorSDK-Swift.h"
-  requires objc
 }
