@@ -364,7 +364,7 @@ result.onFailure((error) {
 
 ![Notification Service Extension Creation](./assets/nse_creation.png)
 
-これらの手順を完了した後、`Minimum Deployment Target` を `14.0` に設定します。  
+これらの手順を完了した後、`Minimum Deployment Target` を `15.0` に設定します。  
 次に、NotificationServiceExtensionターゲットの'Frameworks, Libraries, and Embedded Content'セクションにAppVisorSDK.xcframeworkを追加します。
 
 ![Notification Service Extension Target Configuration](./assets/nse_target_configuration.png)
@@ -412,7 +412,7 @@ class NotificationService: UNNotificationServiceExtension {
 
   ![Notification Content Extension Creation](./assets/nce_creation.png)
 
-6. `Deployment Info` セクションで、`Minimum Deployment Target` を `14.0` に設定します。  
+6. `Deployment Info` セクションで、`Minimum Deployment Target` を `15.0` に設定します。  
 7. `Frameworks, Libraries, and Embedded Content`セクションで、「+」ボタンをクリックし、`AppVisorSDK.xcframework`を追加します。  
 
   ![Notification Content Extension Target Configuration](./assets/nce_target_configuration.png)

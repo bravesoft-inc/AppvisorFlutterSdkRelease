@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/AppVisorSDK-Swift.h</key>
 		<data>
-		/Xd3WonsmT5l2Bd39ZHn8NpnaWg=
+		vwo4cksohtZRc28Xdo6qIQdaU+I=
 		</data>
 		<key>Headers/AppVisorSDK.h</key>
 		<data>
@@ -14,31 +14,31 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		IVcKDjLfSo4huAR/CgtCTndPUfQ=
+		u38EdrZ4KppIHxNdYV/rg6cPzXQ=
 		</data>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		Tty4zFWQpMWJNqljpknDXBn30ww=
+		/p+GSwvI2P7tpNj9v4IcmE7DR40=
 		</data>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		wOo5X9ZFBPalZa4d4kFg3UYOm10=
+		wrsI5m6VwG/ZQ9fNXSwYZpKqc5k=
 		</data>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		uS8bW8rhwFRL2gZx4Mx38gv4dFI=
+		oTGiYnO2Fj9q3sd+GQiaeKbCIJg=
 		</data>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		wOo5X9ZFBPalZa4d4kFg3UYOm10=
+		wrsI5m6VwG/ZQ9fNXSwYZpKqc5k=
 		</data>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		RzH4p52Kgotu8SD0+t+OBwqxAUs=
+		vx0nA1pgvgt+ok3tsamyCPRcLDM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		6mp7ABEGKr9L8JNcDXQyywuhEmc=
+		S6htQtRi4TJ5dp+ZuHgGP3vldo8=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
@@ -51,7 +51,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			s0T5bI3ZZgHdPALOve7DozGSNdi6kZ/Tgp+iS7ngGf8=
+			TD7KMKDC7lZkZlfzaoeQC+oig4b66aZHmpYeHleJ3aw=
 			</data>
 		</dict>
 		<key>Headers/AppVisorSDK.h</key>
@@ -65,42 +65,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pxfa79c5OP+bytJ4xzGalQeA+AviV/vuk0xdy0w3myI=
+			rkUwtdGPKBPjcN5Qiawc64AyD7kjDmLZonfP5SDXp/k=
 			</data>
 		</dict>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			I+BvNKIu+DXHA1Rs9UJLTJu5yXnwkA35vpU52DjekGk=
+			LCN7c5Fa+ZMrLh6jYepBzJ021EQDKyzY/ptSyu1iDZc=
 			</data>
 		</dict>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9BkQ9I6uoEOVH3FURHgslmYgtV9TT2qUg9+5U2/bvk8=
+			bg42OLBSG1gOVjRy2Z20vori+UguajCIjGwORWlVuYc=
 			</data>
 		</dict>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			I+BvNKIu+DXHA1Rs9UJLTJu5yXnwkA35vpU52DjekGk=
+			LCN7c5Fa+ZMrLh6jYepBzJ021EQDKyzY/ptSyu1iDZc=
 			</data>
 		</dict>
 		<key>Modules/AppVisorSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9qsj7Z897jMfXVe46Ul6V7OlsOlW18I8N7VKgvnr7HU=
+			oc+PIflMdjllRiHUy7h/sC2BtOdslIVYCFzIFIhimek=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kmg686LuJHWkTO8lXsz1l8jOev+gvDK3SSC9ofeIdMA=
+			9xrOOXVXuhukzoXuIh/U8+nVj4hypORsOn+Ibie8BzA=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>

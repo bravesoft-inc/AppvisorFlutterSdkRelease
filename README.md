@@ -380,7 +380,7 @@ See the image below:
 
 ![Notification Service Extension Creation](./assets/nse_creation.png)
 
-After completing these steps, set the 'Minimum Deployment Target' to 14.0. Then, add `AppVisorSDK.xcframework` to the NotificationServiceExtension target's 'Frameworks, Libraries, and Embedded Content' section.
+After completing these steps, set the 'Minimum Deployment Target' to 15.0. Then, add `AppVisorSDK.xcframework` to the NotificationServiceExtension target's 'Frameworks, Libraries, and Embedded Content' section.
 
 ![Notification Service Extension Target Configuration](./assets/nse_target_configuration.png)
 
@@ -427,7 +427,7 @@ Follow these steps to create a Notification Content Extension:
 
   ![Notification Content Extension Creation](./assets/nce_creation.png)
 
-6. In the `Deployment Info` section, set the `Minimum Deployment Target` to 14.0.
+6. In the `Deployment Info` section, set the `Minimum Deployment Target` to 15.0.
 7. In the `Frameworks, Libraries, and Embedded Content` section, click the '+' button and add `AppVisorSDK.xcframework`.
 
   ![Notification Content Extension Target Configuration](./assets/nce_target_configuration.png)
